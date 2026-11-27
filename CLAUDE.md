@@ -13,6 +13,7 @@ The app is live at https://analyticalchem.github.io/weather/ (repository `analyt
 - **0.6.0:** Phase 4 accessibility pass (screen reader, keyboard and contrast), plus a °F/°C setting with Fahrenheit as the default.
 - **0.6.1:** the temperature legend moved to the top of its graph, and phones (portrait iPhone) lay everything out correctly.
 - **0.6.2:** accessibility fixes from the owner's automated checker: screen reader names start with the visible text (WCAG 2.5.3), the chart day names are measured again if text spacing changes, and the static page has fallback text and named landmarks.
+- **0.6.3:** GoatCounter visit counting (one script line before `</body>`, shared by every instrumentalteaching.com page; no cookies, nothing shown on screen). It loads from another site, so `sw.js` leaves it alone and offline use is unchanged.
 
 All planned phases are done. See `PLAN.md` for every decision made so far, what's left, and the test checklist. See `DEPLOY.md` for publishing. Ask the owner before any `git push`.
 
